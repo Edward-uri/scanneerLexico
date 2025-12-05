@@ -1,0 +1,27 @@
+======================================================================
+ANALIZADOR LÉXICO - RESULTADOS
+======================================================================
+
+TOKEN                     | LEXEMA                             
+----------------------------------------------------------------------
+KWINICIO                  | inicio                             
+KWSI                      | si                                 
+IDENTIFICADOR             | M7                                 
+KWMIENTRAS                | mientras                           
+IDENTIFICADOR             | He_#                               
+KWREPITE                  | repite                             
+IDENTIFICADOR             | U012                               
+KWHASTA                   | hasta                              
+KWIMPRIMIR                | imprimir                           
+ERROR_LEXICO              | E&#_test                           
+KWSINO                    | sino                               
+KWFIN                     | fin                                
+----------------------------------------------------------------------
+
+ESTADÍSTICAS:
+Total: 12
+Palabras clave: 8
+Identificadores: 3
+Errores: 1
+
+======================================================================

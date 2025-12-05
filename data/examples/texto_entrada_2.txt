@@ -1,0 +1,5 @@
+inicio
+si Hola test123 mientras
+abc invalid E8 H9test
+M7 He_# sino
+fin

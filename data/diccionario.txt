@@ -1,0 +1,8 @@
+KWSI si
+KWSINO sino
+KWMIENTRAS mientras
+KWREPITE repite
+KWHASTA hasta
+KWINICIO inicio
+KWFIN fin
+KWIMPRIMIR imprimir

@@ -1,0 +1,5 @@
+inicio
+si M7 mientras He_#
+repite U012) hasta
+imprimir E&#_test sino
+fin
